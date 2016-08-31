@@ -1,5 +1,5 @@
 - h.264
  - profiles
-  - http://superuser.com/questions/489087/what-are-the-differences-between-h-264-profiles
+   - http://superuser.com/questions/489087/what-are-the-differences-between-h-264-profiles
  - Context-adaptive binary arithmetic coding
-  - https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding
+   - https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding
