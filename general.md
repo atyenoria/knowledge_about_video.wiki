@@ -3,3 +3,5 @@
    - http://superuser.com/questions/489087/what-are-the-differences-between-h-264-profiles
  - Context-adaptive binary arithmetic coding
    - https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding
+ - B slice
+   - https://en.wikipedia.org/wiki/Video_compression_picture_types#Bi-directional_predicted_frames.2Fslices_.28B-frames.2Fslices.29
